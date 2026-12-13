@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T23:37:04.467Z",
+ "updatedAt": "2026-12-13T23:30:00.369Z",
  "colleges": [
   {
    "code": "BAR01",
@@ -10,13 +10,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2354,
-     "updatedAt": "2026-12-12T23:02:34.333Z"
+     "updatedAt": "2026-12-13T22:49:04.992Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2248,
-     "updatedAt": "2026-12-12T23:01:19.878Z"
+     "updatedAt": "2026-12-13T22:46:59.544Z"
     }
    ]
   },
@@ -29,19 +29,19 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 3704,
-     "updatedAt": "2026-12-12T23:09:52.430Z"
+     "updatedAt": "2026-12-13T22:58:43.567Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 3491,
-     "updatedAt": "2026-12-12T23:07:19.501Z"
+     "updatedAt": "2026-12-13T22:55:26.559Z"
     },
     {
      "name": "Summer 2027",
      "slug": "summer-2027",
      "sections": 806,
-     "updatedAt": "2026-12-12T23:05:26.574Z"
+     "updatedAt": "2026-12-13T22:52:20.873Z"
     }
    ]
   },
@@ -54,13 +54,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 1712,
-     "updatedAt": "2026-12-12T23:07:50.787Z"
+     "updatedAt": "2026-12-13T22:55:29.627Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 1729,
-     "updatedAt": "2026-12-12T23:05:12.434Z"
+     "updatedAt": "2026-12-13T22:52:44.615Z"
     }
    ]
   },
@@ -73,13 +73,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2425,
-     "updatedAt": "2026-12-12T23:07:38.719Z"
+     "updatedAt": "2026-12-13T22:55:52.856Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2522,
-     "updatedAt": "2026-12-12T23:05:19.142Z"
+     "updatedAt": "2026-12-13T22:53:00.569Z"
     }
    ]
   },
@@ -92,19 +92,19 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2356,
-     "updatedAt": "2026-12-12T23:14:17.395Z"
+     "updatedAt": "2026-12-13T23:03:58.271Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2349,
-     "updatedAt": "2026-12-12T23:11:05.231Z"
+     "updatedAt": "2026-12-13T23:00:24.221Z"
     },
     {
      "name": "Summer 2027",
      "slug": "summer-2027",
      "sections": 323,
-     "updatedAt": "2026-12-12T23:09:07.817Z"
+     "updatedAt": "2026-12-13T22:57:05.381Z"
     }
    ]
   },
@@ -117,13 +117,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 1808,
-     "updatedAt": "2026-12-12T23:13:40.368Z"
+     "updatedAt": "2026-12-13T23:02:07.032Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 1652,
-     "updatedAt": "2026-12-12T23:10:36.571Z"
+     "updatedAt": "2026-12-13T22:59:36.817Z"
     }
    ]
   },
@@ -136,13 +136,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 262,
-     "updatedAt": "2026-12-12T23:12:20.010Z"
+     "updatedAt": "2026-12-13T23:01:22.834Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 218,
-     "updatedAt": "2026-12-12T23:11:22.204Z"
+     "updatedAt": "2026-12-13T23:00:23.699Z"
     }
    ]
   },
@@ -155,13 +155,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 1040,
-     "updatedAt": "2026-12-12T23:16:16.119Z"
+     "updatedAt": "2026-12-13T23:06:32.613Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 909,
-     "updatedAt": "2026-12-12T23:14:23.793Z"
+     "updatedAt": "2026-12-13T23:04:25.456Z"
     }
    ]
   },
@@ -174,13 +174,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 3883,
-     "updatedAt": "2026-12-12T23:21:29.052Z"
+     "updatedAt": "2026-12-13T23:12:06.136Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 3663,
-     "updatedAt": "2026-12-12T23:17:06.138Z"
+     "updatedAt": "2026-12-13T23:07:16.139Z"
     }
    ]
   },
@@ -193,13 +193,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2258,
-     "updatedAt": "2026-12-12T23:19:15.445Z"
+     "updatedAt": "2026-12-13T23:09:58.387Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2342,
-     "updatedAt": "2026-12-12T23:16:40.833Z"
+     "updatedAt": "2026-12-13T23:07:18.779Z"
     }
    ]
   },
@@ -212,13 +212,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2195,
-     "updatedAt": "2026-12-12T23:20:39.693Z"
+     "updatedAt": "2026-12-13T23:11:48.118Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2025,
-     "updatedAt": "2026-12-12T23:18:20.538Z"
+     "updatedAt": "2026-12-13T23:09:31.197Z"
     }
    ]
   },
@@ -231,13 +231,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 3249,
-     "updatedAt": "2026-12-12T23:24:49.380Z"
+     "updatedAt": "2026-12-13T23:16:52.461Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 3113,
-     "updatedAt": "2026-12-12T23:21:53.601Z"
+     "updatedAt": "2026-12-13T23:13:42.132Z"
     }
    ]
   },
@@ -250,13 +250,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2027,
-     "updatedAt": "2026-12-12T23:27:03.820Z"
+     "updatedAt": "2026-12-13T23:19:21.735Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2440,
-     "updatedAt": "2026-12-12T23:23:39.087Z"
+     "updatedAt": "2026-12-13T23:15:53.018Z"
     }
    ]
   },
@@ -269,13 +269,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 812,
-     "updatedAt": "2026-12-12T23:25:55.339Z"
+     "updatedAt": "2026-12-13T23:16:33.146Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 892,
-     "updatedAt": "2026-12-12T23:23:55.194Z"
+     "updatedAt": "2026-12-13T23:14:37.970Z"
     }
    ]
   },
@@ -288,13 +288,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 3728,
-     "updatedAt": "2026-12-12T23:30:33.288Z"
+     "updatedAt": "2026-12-13T23:22:59.495Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 3370,
-     "updatedAt": "2026-12-12T23:27:36.562Z"
+     "updatedAt": "2026-12-13T23:20:02.621Z"
     }
    ]
   },
@@ -307,13 +307,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2182,
-     "updatedAt": "2026-12-12T23:32:12.733Z"
+     "updatedAt": "2026-12-13T23:24:07.218Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2173,
-     "updatedAt": "2026-12-12T23:28:58.615Z"
+     "updatedAt": "2026-12-13T23:20:46.413Z"
     }
    ]
   },
@@ -326,13 +326,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 2079,
-     "updatedAt": "2026-12-12T23:30:44.387Z"
+     "updatedAt": "2026-12-13T23:24:04.032Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 2149,
-     "updatedAt": "2026-12-12T23:28:46.996Z"
+     "updatedAt": "2026-12-13T23:22:06.573Z"
     }
    ]
   },
@@ -345,13 +345,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 22,
-     "updatedAt": "2026-12-12T23:31:27.218Z"
+     "updatedAt": "2026-12-13T23:24:00.792Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 25,
-     "updatedAt": "2026-12-12T23:31:21.468Z"
+     "updatedAt": "2026-12-13T23:23:54.807Z"
     }
    ]
   },
@@ -364,13 +364,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 471,
-     "updatedAt": "2026-12-12T23:34:15.578Z"
+     "updatedAt": "2026-12-13T23:28:11.052Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 504,
-     "updatedAt": "2026-12-12T23:32:34.965Z"
+     "updatedAt": "2026-12-13T23:26:28.248Z"
     }
    ]
   },
@@ -383,13 +383,13 @@
      "name": "Fall 2026",
      "slug": "fall-2026",
      "sections": 1236,
-     "updatedAt": "2026-12-12T23:36:17.737Z"
+     "updatedAt": "2026-12-13T23:29:19.093Z"
     },
     {
      "name": "Spring 2027",
      "slug": "spring-2027",
      "sections": 1173,
-     "updatedAt": "2026-12-12T23:33:52.305Z"
+     "updatedAt": "2026-12-13T23:26:59.335Z"
     }
    ]
   }
